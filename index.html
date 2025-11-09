@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>LoneStar Mail & Ship | Packing • Shipping • Mailboxes — Frisco, TX</title>
+  <meta name="description" content="LoneStar Mail & Ship — your local Frisco shop for professional packing, decorative & gift packaging, all‑carrier shipping, private mailboxes, notary services, passport photos, and document printing." />
+  <meta property="og:title" content="LoneStar Mail & Ship — Frisco, TX" />
+  <meta property="og:description" content="Frisco‑local: packing, decorative gift packaging, all‑carrier shipping, private mailboxes, notary, passport photos, and printing." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:url" content="https://lonestarmailship.com/" />
+  <link rel="icon" href="./assets/logo-mark.svg" type="image/svg+xml" />
+  <link rel="alternate icon" href="./assets/favicon-32.png" sizes="32x32" />
+  <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{ --bg:#fcfcfd; --surface:#fff; --surface-2:#f5f7fa; --text:#0e1b2b; --muted:#5a6b7f; --brand:#0f2a3d; --accent:#c53329; --border:#e6e9ee; --radius-lg:16px; --shadow:0 10px 30px rgba(2,6,23,.06) }
+    @media (prefers-color-scheme: dark){:root{ --bg:#0b1220; --surface:#0f172a; --surface-2:#0b1325; --text:#e6e9ef; --muted:#a5b4c7; --brand:#8ab4ff; --accent:#ff6b63; --border:#1e293b; --shadow:0 12px 28px rgba(0,0,0,.35) }}
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{margin:0; font-family:Inter, system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial; color:var(--text); background:var(--bg); line-height:1.6}
+    a{color:inherit; text-decoration:none}
+    a:hover{text-decoration:underline}
+    .container{max-width:1200px; margin-inline:auto; padding:0 20px}
+    header{position:sticky; top:0; z-index:30; backdrop-filter:saturate(140%) blur(8px); background:color-mix(in srgb, var(--surface) 88%, transparent); border-bottom:1px solid color-mix(in srgb, var(--border) 90%, transparent)}
+    .nav{display:flex; align-items:center; justify-content:space-between; height:76px}
+    .brand{display:flex; align-items:center; gap:.8rem; color:var(--brand); font-weight:800}
+    .logo{height:36px; width:auto; display:block}
+    nav ul{display:flex; gap:2px; list-style:none; margin:0; padding:2px; background:var(--surface); border:1px solid var(--border); border-radius:12px}
+    nav a{padding:.6rem .9rem; border-radius:10px; font-weight:600}
+    nav a:hover{background:color-mix(in srgb, var(--brand) 10%, transparent); text-decoration:none}
+    .btn{display:inline-flex; align-items:center; gap:.6rem; padding:.85rem 1.1rem; border-radius:12px; border:1px solid var(--border); background:var(--surface); color:var(--brand); font-weight:700; transition:.2s transform ease}
+    .btn:hover{transform:translateY(-1px)}
+    .btn.primary{background:var(--brand); color:#fff}
+    .menu-btn{display:none}
+    .hero{padding:96px 0 56px}
+    .hero-wrap{display:grid; grid-template-columns:1.1fr .9fr; gap:28px; align-items:center}
+    .kicker{display:inline-flex; gap:.5rem; align-items:center; font-weight:700; color:var(--accent); letter-spacing:.08em; text-transform:uppercase; font-size:.78rem}
+    .kicker .dot{inline-size:8px; block-size:8px; border-radius:50%; background:var(--accent)}
+    h1{font-size:clamp(2.2rem,3.6vw + 1rem,3.6rem); line-height:1.08; letter-spacing:-.02em; margin:.25rem 0 .75rem}
+    .lead{font-size:clamp(1.05rem,.6vw + .75rem,1.25rem); color:var(--muted); margin:0 0 1.2rem}
+    .tag{display:inline-flex; align-items:center; gap:.4rem; padding:.35rem .6rem; border:1px solid var(--border); border-radius:999px; font-size:.82rem; color:var(--muted); background:var(--surface)}
+    .card{background:var(--surface); border:1px solid var(--border); border-radius:var(--radius-lg); box-shadow:var(--shadow); padding:18px}
+    .map{height:320px; border-radius:16px; border:1px solid var(--border); overflow:hidden}
+    section{padding:54px 0}
+    .section-muted{background:var(--surface-2); border-top:1px solid var(--border); border-bottom:1px solid var(--border)}
+    .section-title{font-size:2rem; margin:.25rem 0 .5rem; color:var(--brand)}
+    .muted{color:var(--muted)}
+    .grid{display:grid; gap:16px}
+    .grid.cols-3{grid-template-columns:repeat(3,1fr)}
+    .steps{display:grid; grid-template-columns:repeat(3,1fr); gap:16px}
+    .step{background:var(--surface); border:1px dashed color-mix(in srgb, var(--muted) 30%, transparent); border-radius:16px; padding:16px}
+    .plans{display:grid; grid-template-columns:repeat(3,1fr); gap:16px}
+    .plan{padding:22px}
+    .price{font-size:2rem; font-weight:800; letter-spacing:-.02em; color:var(--brand)}
+    footer{padding:36px 0; border-top:1px solid var(--border); color:var(--muted)}
+    .footer-grid{display:grid; grid-template-columns:2fr 1fr 1fr; gap:16px}
+    .hours{list-style:none; padding:0; margin:0}
+    .hours li{display:flex; justify-content:space-between; padding:6px 0; border-bottom:1px dashed var(--border)}
+    @media (max-width: 1000px){ .hero-wrap{grid-template-columns:1fr} .steps{grid-template-columns:1fr} .plans{grid-template-columns:1fr} .grid.cols-3{grid-template-columns:1fr} nav ul{display:none} .menu-btn{display:inline-flex} }
+  </style>
+<script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"LocalBusiness",
+    "name":"LoneStar Mail & Ship",
+    "address":{"@type":"PostalAddress","streetAddress":"400 Stonebrook Parkway, Suite 504","addressLocality":"Frisco","addressRegion":"TX","postalCode":"75036","addressCountry":"US"},
+    "email":"info@lonestarmailship.com",
+    "telephone":"+1-566-378-2767",
+    "areaServed":"Frisco, TX",
+    "openingHoursSpecification":[
+      {"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"09:00","closes":"18:00"},
+      {"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"10:00","closes":"15:00"},
+      {"@type":"OpeningHoursSpecification","dayOfWeek":"Sunday","opens":"10:00","closes":"18:00"}
+    ]
+  }
+  </script>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="container nav" role="navigation" aria-label="Main">
+      <a class="brand" href="#home" aria-label="LoneStar Mail & Ship Home">
+        <!-- Inline SVG logo (no external file, can't break) -->
+        <svg class="logo" viewBox="0 0 420 80" aria-hidden="true">
+          <style>:root{--navy:var(--brand); --red:var(--accent)}</style>
+          <g transform="translate(0,2)">
+            <path fill="var(--red)" d="M20,2 26,22 48,22 30,34 36,54 20,42 4,54 10,34 -8,22 14,22Z" transform="translate(14,8)"/>
+            <g transform="translate(64,20)">
+              <polygon fill="var(--red)" points="0,10 18,3 18,15 0,22"/>
+              <polygon fill="#a32a22" points="18,3 32,8 32,20 18,15"/>
+              <polygon fill="#dd5a50" points="0,10 14,15 32,8 18,3"/>
+            </g>
+          </g>
+          <g transform="translate(110,10)" fill="var(--navy)">
+            <text x="0" y="34" font-size="34" font-weight="800" font-family="Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial">Lone<tspan fill="var(--red)">Star</tspan></text>
+            <text x="1" y="58" font-size="13" font-weight="800" letter-spacing="3" font-family="Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial">MAIL &amp; SHIP</text>
+          </g>
+        </svg>
+        <span class="sr-only">LoneStar Mail & Ship — We ship all carriers</span>
+      </a>
+      <button class="btn menu-btn" id="menuBtn" aria-expanded="false" aria-controls="menu">Menu</button>
+      <nav>
+        <ul id="menu">
+          <li><a href="#services">Services</a></li>
+          <li><a href="#local">About</a></li>
+          <li><a href="#pricing">Mailboxes</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <a class="btn" href="tel:+15663782767" aria-label="Call LoneStar Mail & Ship at (566) 378-2767 (LoneStarMS)">Call (566) 378‑2767 (LoneStarMS)</a>
+        <a class="btn primary" href="#contact">Get a Quote</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="home">
+    <!-- Hero -->
+    <section class="hero container">
+      <div class="hero-wrap">
+        <div>
+          <span class="kicker"><span class="dot"></span> Frisco, Texas</span>
+          <h1>Professional packing, all‑carrier shipping, and private mailboxes.</h1>
+          <p class="lead">Locally owned in Frisco. We compare FedEx, UPS, USPS, DHL, and LSO to find the best price and speed. Expert packing for fragile and high‑value items, plus decorative gift packaging. Real street‑address mailboxes.</p>
+          <div class="quick-facts" aria-label="Supported carriers" style="display:flex; gap:10px; flex-wrap:wrap">
+            <span class="tag">FedEx</span><span class="tag">UPS</span><span class="tag">USPS</span><span class="tag">DHL</span><span class="tag">LSO</span>
+          </div>
+          <div style="display:flex; gap:.7rem; flex-wrap:wrap; margin-top:12px">
+            <a class="btn primary" href="#contact">Start a shipment</a>
+            <a class="btn" href="#services">See services</a>
+          </div>
+        </div>
+        <div class="card">
+          <div style="display:flex; gap:16px; flex-wrap:wrap">
+            <div style="flex:1 1 320px">
+              <h3 style="margin:.25rem 0 .5rem">Visit Us</h3>
+              <p class="muted">400 Stonebrook Parkway, Suite 504<br/>Frisco, Texas 75036</p>
+              <p class="muted">📧 <a href="mailto:info@lonestarmailship.com">info@lonestarmailship.com</a><br/>☎ <a href="tel:+15663782767">(566) 378‑2767 (LoneStarMS)</a></p>
+            </div>
+            <div style="flex:1 1 320px">
+              <div class="map">
+                <iframe title="Map to LoneStar Mail & Ship" width="100%" height="100%" style="border:0" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=400%20Stonebrook%20Parkway%2C%20Suite%20504%2C%20Frisco%2C%20TX%2075036&output=embed"></iframe>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="section-muted">
+      <div class="container">
+        <span class="kicker">Services</span>
+        <h2 class="section-title">Everything you need to ship with confidence</h2>
+        <p class="muted">From overnight documents to international freight, we handle the details—labels, insurance, customs, and claims.</p>
+
+        <div class="grid cols-3" style="margin-top:16px">
+          <article class="card"><h3>All‑Carrier Shipping</h3><p class="muted">Domestic & international via FedEx, UPS, USPS, DHL, and LSO. Express, ground, freight, and help with paperwork.</p></article>
+          <article class="card"><h3>Professional Packing</h3><p class="muted">Custom boxes, double‑boxing, foam/bubble, fragile & high‑value standards. We pack to carrier guidelines.</p></article>
+          <article class="card"><h3>Packaging Specialties</h3><p class="muted">Art, electronics, computers, guitars, antiques, and odd‑size items. Crating and foam‑in‑place available on request.</p></article>
+
+          <article class="card"><h3>Decorative & Gift Packaging</h3><p class="muted">Gift wrap, themed boxes, tissue, ribbons, greeting cards, and safe presentation for birthdays, holidays, and events.</p></article>
+          <article class="card"><h3>Notary Services</h3><p class="muted">Walk‑in notary for acknowledgments, jurats, and copies. <strong>Bring a valid photo ID.</strong> Call ahead for witnesses.</p></article>
+          <article class="card"><h3>Passport Photos</h3><p class="muted">US‑compliant passport/visa photos printed in minutes. Form printing & guidance available. <em>Not a passport acceptance facility.</em></p></article>
+
+          <article class="card"><h3>Printing & Copies</h3><p class="muted">B&W/color prints, scans to email, laminating, and simple document finishing. Email files to <a href="mailto:info@lonestarmailship.com">info@lonestarmailship.com</a>.</p></article>
+          <article class="card"><h3>Packaging Supplies</h3><p class="muted">Boxes, tape, bubble wrap, poly mailers, padded mailers, tubes—everything for safe shipping.</p></article>
+          <article class="card"><h3>Help & Support</h3><p class="muted">Carrier comparisons, address checks, label creation, pickup scheduling, and claims assistance.</p></article>
+        </div>
+
+        <div class="steps" style="margin-top:18px">
+          <div class="step"><strong>1) Bring it in</strong><br/><span class="muted">Or call for pickup options.</span></div>
+          <div class="step"><strong>2) We pack & compare</strong><br/><span class="muted">Choose price vs. speed across carriers.</span></div>
+          <div class="step"><strong>3) Ship & track</strong><br/><span class="muted">Get a receipt and tracking instantly.</span></div>
+        </div>
+
+        <div class="card" style="margin-top:18px; display:flex; gap:12px; flex-wrap:wrap; align-items:center">
+          <div style="flex:1 1 320px"><strong>Track a package</strong><div class="muted">Go straight to your carrier’s page.</div></div>
+          <div style="display:flex; gap:.6rem; flex-wrap:wrap">
+            <a class="btn" href="https://www.fedex.com/fedextrack/" target="_blank" rel="noopener">FedEx</a>
+            <a class="btn" href="https://www.ups.com/track" target="_blank" rel="noopener">UPS</a>
+            <a class="btn" href="https://tools.usps.com/go/TrackConfirmAction" target="_blank" rel="noopener">USPS</a>
+            <a class="btn" href="https://www.dhl.com/us-en/home/tracking.html" target="_blank" rel="noopener">DHL</a>
+            <a class="btn" href="https://www.lso.com/track/" target="_blank" rel="noopener">LSO</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Mailbox pricing -->
+    <!-- Local Section -->
+    <section id="local" class="section-muted">
+      <div class="container">
+        <span class="kicker">Frisco Local</span>
+        <h2 class="section-title">Proudly serving Frisco and nearby neighborhoods</h2>
+        <p class="muted">We are a locally owned and operated shop at 400 Stonebrook Parkway, Suite 504. Easy parking out front and fast service from real people. We love helping our neighbors—residents, small businesses, home‑based sellers, and teams.</p>
+        <div class="grid cols-3" style="margin-top:16px">
+          <article class="card"><h3>Neighborhood Focus</h3><p class="muted">Frisco, Little Elm, The Colony, Prosper, and West Plano. Ask about same‑day drop‑offs.</p></article>
+          <article class="card"><h3>Small‑Business Friendly</h3><p class="muted">Mailbox street addresses for LLCs, bulk receiving, returns help, and shipping advice that saves money.</p></article>
+          <article class="card"><h3>Community First</h3><p class="muted">We support local drives and school projects—bring your item in and we’ll guide you from packing to label.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing">
+      <div class="container">
+        <span class="kicker">Mailboxes</span>
+        <h2 class="section-title">Private Mailbox Plans</h2>
+        <p class="muted">All plans include a real street address, package receiving, and secure pickup. Edit pricing below.</p>
+        <div class="plans" style="margin-top:12px">
+          <article class="card" aria-labelledby="small-plan-title">
+            <h3 id="small-plan-title">Small</h3>
+            <p class="price">$15 <small>/mo</small></p>
+            <ul class="muted"><li>For letters & small parcels</li><li>Street address (Suite #)</li><li>Package receiving</li></ul>
+            <a class="btn" href="#contact">Reserve</a>
+          </article>
+          <article class="card" aria-labelledby="medium-plan-title">
+            <h3 id="medium-plan-title">Medium</h3>
+            <p class="price">$22 <small>/mo</small></p>
+            <ul class="muted"><li>Fits most packages</li><li>Text/email notifications</li><li>Optional forwarding</li></ul>
+            <a class="btn primary" href="#contact">Reserve</a>
+          </article>
+          <article class="card" aria-labelledby="large-plan-title">
+            <h3 id="large-plan-title">Large</h3>
+            <p class="price">$29 <small>/mo</small></p>
+            <ul class="muted"><li>For high volume</li><li>Bulk receiving</li><li>Business name on file</li></ul>
+            <a class="btn" href="#contact">Reserve</a>
+          </article>
+        </div>
+        <p class="muted" style="margin-top:8px">Note: Replace pricing with your actual rates or show “Call for pricing”.</p>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="section-muted">
+      <div class="container faq">
+        <span class="kicker">FAQ</span>
+        <h2 class="section-title">Common Questions</h2>
+
+        <div class="faq-item"><div class="faq-q" role="button" aria-expanded="false">Do you ship with all major carriers?<span>+</span></div><div class="faq-a">Yes. We compare rates and services across FedEx, UPS, USPS, DHL, and LSO and help you pick the best option.</div></div>
+        <div class="faq-item"><div class="faq-q" role="button" aria-expanded="false">Can you pack fragile or awkward items (art, guitars, computers)?<span>+</span></div><div class="faq-a">Absolutely. We build custom protection—double boxing, foam‑in‑place, corner/edge guards, and crates when needed.</div></div>
+        <div class="faq-item"><div class="faq-q" role="button" aria-expanded="false">Do you offer decorative or gift packaging?<span>+</span></div><div class="faq-a">Yes. We can gift‑wrap and present your item with tissue, ribbon, and cards, then ship safely to arrive looking great.</div></div>
+        <div class="faq-item"><div class="faq-q" role="button" aria-expanded="false">Do mailboxes include a street address?<span>+</span></div><div class="faq-a">Yes. You get a real street address (Suite #), package receiving, and optional mail forwarding.</div></div>
+        <div class="faq-item"><div class="faq-q" role="button" aria-expanded="false">Do you have a notary on site?<span>+</span></div><div class="faq-a">Yes, most days. Please bring a valid government photo ID; call ahead for witness availability.</div></div>
+        <div class="faq-item"><div class="faq-q" role="button" aria-expanded="false">Passport services—what do you provide?<span>+</span></div><div class="faq-a">We take US‑compliant passport photos and can print forms and copies. We are <strong>not</strong> an acceptance facility—submit applications at an authorized location.</div></div>
+        <div class="faq-item"><div class="faq-q" role="button" aria-expanded="false">Can I email files for printing?<span>+</span></div><div class="faq-a">Yes. Send PDFs to <a href="mailto:info@lonestarmailship.com">info@lonestarmailship.com</a>. We also offer scanning to email and laminating.</div></div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+      <div class="container">
+        <span class="kicker">Contact</span>
+        <h2 class="section-title">Get a quote or ask a question</h2>
+        <div class="card" style="display:grid; grid-template-columns:1fr 1fr; gap:16px">
+          <form id="contactForm" class="form" novalidate>
+            <label><span>Name</span><input class="input" type="text" name="name" required minlength="2" placeholder="Jane Doe" /></label>
+            <label><span>Email</span><input class="input" type="email" name="email" required placeholder="jane@example.com" /></label>
+            <label><span>Phone</span><input class="input" type="tel" name="phone" placeholder="(xxx) xxx‑xxxx" /></label>
+            <label><span>How can we help?</span><textarea class="input" name="message" rows="6" required minlength="10" placeholder="Tell us what you're shipping or which mailbox plan you need."></textarea></label>
+            <label style="display:flex; align-items:center; gap:.6rem"><input type="checkbox" name="consent" required /><span class="muted">I agree to the processing of my data for contact purposes.</span></label>
+            <div style="display:flex; gap:.6rem; align-items:center; flex-wrap:wrap">
+              <button class="btn primary" type="submit">Send</button>
+              <a class="btn" href="mailto:info@lonestarmailship.com">Email Us</a>
+              <a class="btn" href="tel:+15663782767">Call (566) 378‑2767 (LoneStarMS)</a>
+              <span id="formMsg" class="muted" role="status" aria-live="polite"></span>
+            </div>
+          </form>
+          <aside aria-label="Business info">
+            <div class="card" style="box-shadow:none">
+              <div style="display:flex; align-items:center; gap:.6rem; color:var(--brand); font-weight:800">
+                <!-- reuse inline logo small -->
+                <svg class="logo" viewBox="0 0 420 80" aria-hidden="true"><style>:root{--navy:var(--brand); --red:var(--accent)}</style><g transform="translate(0,2)"><path fill="var(--red)" d="M20,2 26,22 48,22 30,34 36,54 20,42 4,54 10,34 -8,22 14,22Z" transform="translate(14,8)"/><g transform="translate(64,20)"><polygon fill="var(--red)" points="0,10 18,3 18,15 0,22"/><polygon fill="#a32a22" points="18,3 32,8 32,20 18,15"/><polygon fill="#dd5a50" points="0,10 14,15 32,8 18,3"/></g></g><g transform="translate(110,10)" fill="var(--navy)"><text x="0" y="34" font-size="34" font-weight="800" font-family="Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial">Lone<tspan fill="var(--red)">Star</tspan></text><text x="1" y="58" font-size="13" font-weight="800" letter-spacing="3" font-family="Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial">MAIL &amp; SHIP</text></g></svg>
+                <strong>LoneStar Mail & Ship</strong>
+              </div>
+              <p class="muted" style="margin:.4rem 0 .5rem">400 Stonebrook Parkway, Suite 504<br/>Frisco, Texas 75036</p>
+              <p class="muted" style="margin:.2rem 0">📧 <a href="mailto:info@lonestarmailship.com">info@lonestarmailship.com</a><br/>☎ <a href="tel:+15663782767">(566) 378‑2767</a></p>
+              <h4 style="margin:1rem 0 .3rem; color:var(--brand)">Hours</h4>
+              <ul class="hours"><li><span>Mon–Fri</span><span>9:00am – 6:00pm</span></li><li><span>Sat</span><span>10:00am – 3:00pm</span></li><li><span>Sun</span><span>10:00am – 6:00pm</span></li></ul>
+              <div class="map" style="margin-top:12px"><iframe title="Map to LoneStar Mail & Ship" width="100%" height="100%" style="border:0" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=400%20Stonebrook%20Parkway%2C%20Suite%20504%2C%20Frisco%2C%20TX%2075036&output=embed"></iframe></div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-grid">
+      <div>
+        <div class="brand" style="margin:0 0 .25rem 0">
+          <!-- Inline logo mark only for footer -->
+          <svg class="logo" viewBox="0 0 80 80" aria-hidden="true"><path fill="var(--accent)" d="M20,8 26,28 48,28 30,40 36,60 20,48 4,60 10,40 -8,28 14,28Z" transform="translate(24,10)"/></svg>
+          <span>LoneStar Mail & Ship</span>
+        </div>
+        <p class="muted">Professional packing and shipping with all major carriers. Private mailboxes with a real street address.</p>
+      </div>
+      <div>
+        <strong>Links</strong>
+        <ul style="list-style:none; padding:0; margin:.4rem 0 0 0">
+          <li><a href="#services">Services</a></li>
+          <li><a href="#pricing">Mailboxes</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <strong>Legal</strong>
+        <ul style="list-style:none; padding:0; margin:.4rem 0 0 0">
+          <li><a href="#">Privacy</a></li>
+          <li><a href="#">Terms</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container" style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:10px; margin-top:14px">
+      <p>&copy; <span id="year"></span> LoneStar Mail & Ship — Frisco, TX</p>
+      <p class="muted">We ship all carriers</p>
+    </div>
+  </footer>
+
+  <script>
+    const $ = (sel, el=document) => el.querySelector(sel)
+
+    // Mobile menu
+    const menuBtn = $('#menuBtn'); const menu = $('#menu')
+    menuBtn?.addEventListener('click', () => { const open = menu.style.display === 'flex'; menu.style.display = open ? 'none' : 'flex'; menu.style.flexDirection = 'column'; menuBtn.setAttribute('aria-expanded', String(!open)) })
+
+    // Contact form (feedback only)
+    const form = $('#contactForm'); const formMsg = $('#formMsg')
+    form?.addEventListener('submit', (e) => { e.preventDefault(); formMsg.textContent = ''; if (!form.checkValidity()) { formMsg.textContent = 'Please fix highlighted fields.'; formMsg.style.color = '#b91c1c'; form.reportValidity(); return } const data = Object.fromEntries(new FormData(form).entries()); formMsg.style.color = 'inherit'; formMsg.textContent = `Thanks, ${data.name}! We will reply to ${data.email}.`; form.reset() })
+
+    // FAQ toggles
+    document.querySelectorAll('.faq-q').forEach(q => { q.addEventListener('click', () => { const a = q.nextElementSibling; const open = a.style.display === 'block'; a.style.display = open ? 'none' : 'block'; q.setAttribute('aria-expanded', String(!open)); q.querySelector('span').textContent = open ? '+' : '–' }) })
+
+    // Year in footer
+    $('#year').textContent = new Date().getFullYear()
+  </script>
+</body>
+</html>
